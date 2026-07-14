@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>Student Registration Form</title>
+    </head>
+    
+    <body>
+       <h1>Student Registration Form</h1>
+
+       <hr>
+
+       <form>
+        <label for="Name">Name</label>
+           <br>
+           <input 
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required>
+
+            <br><br>
+
+        <label for="email">Email</label>
+            <br>
+            <input
+                type="email"
+                id="emial"
+                name="email"
+                placeholder="Enter your email"
+                required>
+                
+            <br><br>
+
+        <label for="Phone">Phone</label>
+             <br>
+             <input
+                 type="tel"
+                 id="phone"
+                 name="phone"
+                 placeholder="03XXXXXXXXX"
+                 required>
+
+            <br><br>
+
+        <label>Gender</label>
+             <br>
+             <input
+                 type="radio"
+                 id="Male"
+                 name="Gender"
+                 value="Male">
+             <label for="male">Male</label>
+
+             <input
+                 type="radio"
+                 id="female"
+                 name="Gender"
+                 value="Female">
+             <label for="female">Female</label>
+
+             <br><br>
+
+        <label for="depaartment">Department</label>
+          <select id="department" name="department">
+             <option>Software engineering</option>
+             <option>Artificial Intelligence</option>
+             <option>Computer engineering</option>
+             <option>Computer science</option>
+          </select>
+
+           <br><br>
+
+        <label for="semester">Semester</label>
+           <br>
+
+        <select id="semester" name="semester"> 
+            <option>1</option>
+            <option>2</option>
+            <option selected>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+        </select>
+
+        <br><br>
+
+        <label for="password">Password</label>
+
+        <br>
+       
+        <input
+         type="password"
+         id="password"
+         name="password"
+         placeholder="enter password"
+         required>
+
+         <br><br>
+
+         <button type="submit">submit</button>
+         <button type="reset">reset</button>
+           
+       </form>
+    </body>
+</html>
